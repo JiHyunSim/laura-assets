@@ -10,10 +10,16 @@
     "https://export-download.canva.com/06R5Q/DAHdyu06R5Q/-1/0/0005-477906900988592632.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261215T044420Z&X-Amz-Expires=31719&X-Amz-Signature=c5cc320d74608cf9cf480c36c43e292dd5b708b5092383a5da27feb582edda9c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2015%20Dec%202026%2013%3A32%3A59%20GMT"
   ],
   "source_images_expire": "2026-12-15T12:53:00Z",
-  "images": [],
+  "images": [
+    "https://cdn.jsdelivr.net/gh/JiHyunSim/laura-assets@620b816e1245cb6ccdda17b575366f0f02e5c352/posts/2026-12-15-tart/1.jpg",
+    "https://cdn.jsdelivr.net/gh/JiHyunSim/laura-assets@620b816e1245cb6ccdda17b575366f0f02e5c352/posts/2026-12-15-tart/2.jpg",
+    "https://cdn.jsdelivr.net/gh/JiHyunSim/laura-assets@620b816e1245cb6ccdda17b575366f0f02e5c352/posts/2026-12-15-tart/3.jpg",
+    "https://cdn.jsdelivr.net/gh/JiHyunSim/laura-assets@620b816e1245cb6ccdda17b575366f0f02e5c352/posts/2026-12-15-tart/4.jpg",
+    "https://cdn.jsdelivr.net/gh/JiHyunSim/laura-assets@620b816e1245cb6ccdda17b575366f0f02e5c352/posts/2026-12-15-tart/5.jpg"
+  ],
   "caption": "이 포스팅은 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n연말 감사 선물을 3만원대로 찾고 있다면\n르까도드마비 플라워벌룬 한입 타르트 16개입을 정리했어요.\n\n- 4가지 맛, 16개입\n- 33,000원 (12월 15일 기준)\n- HACCP 인증, 무료배송\n- 제주·도서산간은 배송 불가\n\n카카오톡 선물하기로 바로 보낼 수 있어요.\n선물 링크는 프로필에 있어요.\n\n#연말선물 #감사선물 #한입타르트 #카카오톡선물하기 #3만원대선물 #디저트선물 #타르트선물 #연말인사",
   "approved": false,
-  "status": "new",
+  "status": "images_ready",
   "dry_run": null,
   "published": {
     "at": "2026-12-15T11:51:00Z",
