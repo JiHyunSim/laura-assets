@@ -55,7 +55,39 @@ def common(r, text, price_check, season_is_fail):
         r.ok(not prices, "가격 확인 기록", "글에 가격이 있는데 price_check 가 없음" if prices else "가격 언급 없음")
 
 
+def hub(path, d):
+    r = R(f"블로그 링크 모음 {path.parent.name}")
+    html = d["content_html"]
+    text = re.sub(r"<[^>]+>", " ", html)
+    first_p = re.search(r"<p>(.*?)</p>", html, re.S)
+    r.ok(first_p and DISCLOSURE in first_p.group(1), "대가성 문구가 맨 위")
+    items = d.get("hub_items") or []
+    links = re.findall(r'<a\s[^>]*href="([^"]+)"[^>]*>', html)
+    cur = [l for l in links if CURATOR.fullmatch(l)]
+    own = [l for l in links if l.startswith(CFG["blog_url"])]
+    r.ok(len(cur) == len(items) and set(cur) == {i["curator_link"] for i in items}, "번호마다 큐레이터 링크 1개", f"링크 {len(cur)}개 / 상품 {len(items)}개")
+    r.ok(len(links) == len(cur) + len(own), "다른 곳 링크 없음 (큐레이터·우리 블로그만)", f"전체 {len(links)}개")
+    r.ok(all('sponsored' in a for a in re.findall(r"<a\s[^>]*>", html) if "gift-link.kakao.com" in a), "큐레이터 링크에 rel=sponsored")
+    nos = [i["no"] for i in items]
+    r.ok(nos == list(range(1, len(items) + 1)), "번호가 1부터 이어짐", str(nos))
+    for i in items:
+        r.ok(f'<h2>{i["no"]}. ' in html, f'{i["no"]}번 제목 있음')
+    imgs = re.findall(r'<img[^>]+src="([^"]+)"', html)
+    r.ok(len(imgs) >= 1 and all(x.startswith(CFG["image_host"]) for x in imgs), "직접 만든 이미지(저장소 주소)", f"{len(imgs)}장")
+    for w in COUPON:
+        if w in text:
+            r.ok(False, "쿠폰·혜택가 표현 없음", w)
+    found = [w for w in SEASONAL if w in d["title"] + text]
+    r.ok(not found, "계절 단어 없음", ", ".join(found))
+    prices = {int(p.replace(",", "")) for p in PRICE.findall(text)}
+    want = {i["price_check"]["sale_price"] for i in items}
+    r.ok(prices == want, "가격 = 확인한 판매가", f"글 {sorted(prices)} / 확인 {sorted(want)}")
+    return r, imgs
+
+
 def blog(path, d):
+    if d.get("kind") == "hub":
+        return hub(path, d)
     r = R(f"블로그 {path.parent.name}")
     html = d["content_html"]
     text = re.sub(r"<[^>]+>", " ", html)
@@ -85,8 +117,17 @@ def ig(path, d):
     imgs = d.get("images") or []
     r.ok(1 <= len(imgs) <= 10 and all(i.startswith(CFG["image_host"]) for i in imgs), "이미지 1~10장(저장소 주소)", f"{len(imgs)}장")
     if "프로필" in cap:
-        r.ok(d.get("curator_link") in CFG["instagram_profile_links"], "'프로필 링크' 안내 = 실제 프로필 링크",
-             f"이 글 {d.get('curator_link')} / 프로필 {', '.join(CFG['instagram_profile_links'])}")
+        prof = CFG["instagram_profile_links"]
+        if CFG["blog_url"] in prof or CFG["blog_url"] + "/" in prof:
+            hubd = json.loads((ROOT / "posts" / "blog-hub" / "blogger.json").read_text())
+            m = re.search(r"(\d+)번", cap)
+            item = next((i for i in hubd.get("hub_items", []) if m and i["no"] == int(m.group(1))), None)
+            r.ok(item is not None and item["curator_link"] == d.get("curator_link"),
+                 "캡션의 번호 = 블로그 링크 모음의 같은 상품", f"캡션 {m.group(0) if m else '번호 없음'}")
+            r.ok(bool(hubd.get("published")), "블로그 링크 모음 글이 올라가 있음", "아직 안 올라감" if not hubd.get("published") else hubd.get("url", ""))
+        else:
+            r.ok(d.get("curator_link") in prof, "'프로필 링크' 안내 = 실제 프로필 링크",
+                 f"이 글 {d.get('curator_link')} / 프로필 {', '.join(prof)}")
     r.warn("슬라이드 속 글자는 사람이 확인", "이미지 안 글자는 자동 검사 못 함")
     common(r, cap, d.get("price_check"), season_is_fail=False)
     return r, imgs
