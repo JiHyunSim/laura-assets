@@ -20,9 +20,9 @@
     "sale_price": 37900,
     "regular_price": 39900
   },
-  "approved": false,
-  "approved_at": null,
-  "approved_by": null,
+  "approved": true,
+  "approved_at": "2026-12-15T23:50:04Z",
+  "approved_by": "cmsg_017ndbPupc2U9PwG8agMbamUARLk5YLjaW83AGzYJ3mfXd",
   "status": "draft",
   "blogger_post_id": null,
   "url": null,
