@@ -2,7 +2,7 @@
   "no": 3,
   "product": "로이체 [단독] 2026 산리오 헬로키티 빗고데기",
   "curator_link": "https://gift-link.kakao.com/c/WsbhIsYu",
-  "review_url": null,
+  "review_url": "https://laura-gift-guide.blogspot.com/2026/12/2030.html",
   "price_check": {
     "checked_at": "2026-12-15T23:58:00Z",
     "source": "gift.kakao.com/product/14488843",
@@ -10,5 +10,5 @@
     "regular_price": 39900
   },
   "html": "<h2>3. 로이체 [단독] 2026 산리오 헬로키티 빗고데기</h2>\n<p>캐릭터 소품을 좋아하는 분께 어울리는 헬로키티 빗고데기예요. 예약판매 상품이라 2027년 1월 5일부터 순서대로 출고돼요.</p>\n<ul>\n<li>판매가 37,900원 · 기본 배송비 무료 · 제주와 도서산간 지역 추가 배송비 (2026년 12월 16일 확인)</li>\n<li><a href=\"__REVIEW_URL__\">자세한 정리 글 읽기</a></li>\n<li><a href=\"https://gift-link.kakao.com/c/WsbhIsYu\" rel=\"sponsored nofollow\">카카오톡 선물하기에서 보기 (제휴 링크)</a></li>\n</ul>\n",
-  "note": "빗고데기 블로그 글이 올라간 뒤 로라가 review_url 을 채워 blogger.json 의 hub_items 와 본문(2번 다음)에 붙인다. 맥은 이 파일을 읽지 않는다."
+  "note": "링크 모음에 붙임 (12-16 09:0x)."
 }
