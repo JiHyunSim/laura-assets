@@ -21,8 +21,13 @@
   "approved": false,
   "approved_at": null,
   "approved_by": null,
-  "status": "images_ready",
-  "dry_run": null,
+  "status": "dry_run_ok",
+  "dry_run": {
+    "at": "2026-12-15T12:40:42Z",
+    "result": "FINISHED",
+    "item_containers": 5,
+    "content": "02930ed7745a5788dd40ef3ec3cddecb451d531202ba2bbf8220fd0278305df4"
+  },
   "published": null,
   "error": null,
   "price_check": {
