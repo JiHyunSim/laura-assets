@@ -73,3 +73,18 @@ new → images_ready → dry_run_ok → published
 ## 상품 이미지 (미정)
 - 판매자 상품 사진을 큐레이터가 써도 되는지 공개된 카카오 문서에서 찾지 못함. 큐레이터 이용약관·운영정책은 휴대폰 앱 가입 화면에서만 보임.
 - 정해질 때까지 판매자 사진은 받지도 쓰지도 않는다. 카드뉴스는 우리 캔바 그림과 "연출용 일러스트" 표시로 만든다.
+
+## 링크 모음 페이지 (준비만, 아직 공개 안 함)
+- tools/build_hub.py 가 posts/*/post.json 의 product·curator_link·hub_no 만 읽어 번호 매긴 index.html 을 만든다.
+- curator_link 는 https://gift-link.kakao.com/c/ 로 시작할 때만. 게시된 묶음만 넣는다. 맨 위 대가성 문구.
+- hub_no: 묶음마다 프로필 링크 번호. 게시할 때 맥이 비어 있으면 (가장 큰 번호 + 1) 로 채운다. 한 번 정한 번호는 바꾸지 않는다.
+- 공개(깃허브 페이지 켜기)는 대표님 확인 뒤. 공개하면 대표님이 주소를 큐레이터 활동 채널과 인스타 프로필 링크에 등록.
+
+## 댓글 자동 답글 (기본 꺼짐)
+- 게시된 묶음(published 와 media_id, hub_no 가 있는 것)의 새 댓글에 우리 계정이 답글 하나를 단다. 링크는 넣지 않고 "프로필 링크 N번" 안내만.
+- 문구는 replies/config.json 의 variants 중 하나를 고르고 {no}·{product} 두 자리만 채운다. 그 밖의 저장소 글은 명령으로 읽지 않는다.
+- 조건: replies/config.json approved=true 이고 맥 설정 REPLY_MODE=on (또는 test: 시험 계정 댓글만). 기본 off, off 면 댓글을 읽지도 않는다.
+- reply_to_all_comments=false 면 keywords 중 하나가 들어간 댓글에만 단다.
+- 건너뜀: 우리 계정 댓글, 우리가 이미 답글을 단 댓글, 같은 게시물에서 이미 답글을 받은 사람의 다른 댓글, max_comment_age_days 지난 댓글.
+- 상한: 한 회차 per_run_cap, 최근 24시간 daily_cap. 같은 문구가 연달아 나오지 않게 고른다.
+- 저장소 기록에는 확인한 댓글 수·단 답글 수·오류 코드만. 댓글 내용과 작성자는 남기지 않는다.
