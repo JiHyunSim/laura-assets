@@ -93,3 +93,8 @@ new → images_ready → dry_run_ok → published
 - 묶음 폴더의 threads.json: body(3~5줄, 링크 없음)와 first_comment(첫 줄은 대가성 문구, 그다음 큐레이터 링크).
 - 맥 poster.py 가 approved=true 인 threads.json 만 올린다. 순서: 본문 글 게시 → 우리 글에 답글로 first_comment 게시. 맥 설정 THREADS_MODE=off 가 기본.
 - 토큰은 맥 .env 에서만 읽는다. 저장소 기록에는 숫자와 오류 코드, 게시물 id 만.
+
+## 구글 블로그(블로거) (준비 중, 기본 꺼짐)
+- 묶음 폴더의 blogger.json: title, labels, content_html (맨 위 대가성 문구, 제휴 링크는 rel="sponsored nofollow").
+- 맥 poster.py 가 approved=true 인 blogger.json 만 Blogger API v3 posts.insert 로 올린다. 맥 설정 BLOGGER_MODE=off 가 기본.
+- OAuth 클라이언트 정보와 갱신 토큰은 맥 .env 에서만 읽는다. 저장소 기록에는 숫자, 오류 코드, 게시물 id 와 주소만.
