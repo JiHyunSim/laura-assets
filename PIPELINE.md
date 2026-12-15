@@ -40,3 +40,11 @@ new → images_ready → dry_run_ok → published
 - 읽은 값은 post.json 의 `price_check` 에 남긴다 (checked_at, source, sale_price, max_benefit_price, coupons).
 - 캡션과 카드에는 그날 페이지에 보이는 값만 쓰고, 쿠폰 조건을 함께 쓰고, "가격과 쿠폰은 바뀔 수 있어요"를 넣는다.
 - 대표님 '올려' 직전에 다시 확인해서 값이 바뀌었으면 캡션을 고치고 다시 여쭌다.
+
+## 댓글 DM (댓글 단 분께 상품 링크 보내기)
+- 게시된 묶음(`status=published`, `published.media_id` 있음)의 새 댓글마다, 그 묶음의 `curator_link` 를 DM 한 번 보낸다 (Instagram 비공개 답장, comment_id 로 보냄).
+- 보내는 문구는 `dm/config.json` 의 `text` 하나뿐. `{product}`, `{curator_link}` 두 자리만 채운다. 대표님이 승인해야 `approved=true` (로라가 기록).
+- 맥은 `approved=true` 이고, 맥 .env 의 `DM_MODE` 가 `on` 일 때만 보낸다. `test` 면 맥에만 적힌 시험 계정 댓글에만 보낸다. 기본은 `off`.
+- 같은 댓글에는 절대 두 번 보내지 않는다. 우리 계정 댓글, 7일 지난 댓글은 건너뛴다. 하루 최대 `daily_cap`, 한 회차 최대 `per_run_cap`.
+- `curator_link` 는 `https://gift-link.kakao.com/c/` 로 시작해야 한다. 아니면 보내지 않는다.
+- 기록에는 개수와 오류 코드만 남긴다. 댓글 내용, 아이디, 이름, 토큰은 남기지 않는다.
