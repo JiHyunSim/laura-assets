@@ -23,10 +23,10 @@
   "approved": true,
   "approved_at": "2026-12-15T23:50:04Z",
   "approved_by": "cmsg_017ndbPupc2U9PwG8agMbamUARLk5YLjaW83AGzYJ3mfXd",
-  "status": "draft",
-  "blogger_post_id": null,
-  "url": null,
-  "published": null,
+  "status": "published",
+  "blogger_post_id": "7983688605581029319",
+  "url": "https://laura-gift-guide.blogspot.com/2026/12/2030.html",
+  "published": "2026-12-15T23:53:26Z",
   "error": null,
   "note": "올라가면 이 글 주소를 링크 모음 3번 review_url 로 넣음 (posts/blog-hub/next-item.json)."
 }
