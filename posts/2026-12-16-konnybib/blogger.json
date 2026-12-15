@@ -22,10 +22,10 @@
   "approved": false,
   "approved_at": null,
   "approved_by": null,
-  "status": "draft",
+  "status": "on_hold",
   "blogger_post_id": null,
   "url": null,
   "published": null,
   "error": null,
-  "note": "큐레이터 링크 자리 __CURATOR_LINK__ (카카오 재로그인 후 채움). 채우기 전에는 자체 리뷰에서 실패."
+  "note": "보류(12-16): 아기용품이라 새 대상(20~30대 여성)과 맞지 않아 쓰지 않음. 큐레이터 링크 자리 __CURATOR_LINK__ 그대로라 검사에서 실패하는 게 정상."
 }

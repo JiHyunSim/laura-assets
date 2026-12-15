@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-15T23:20:00Z",
+  "source": "gift.kakao.com/ranking/category/11000 (12.16 08:00 기준 화면)",
+  "note": "광고 칸 제외. 가격은 랭킹 화면에 보인 판매가. 글을 쓰기 전에 상품 페이지에서 다시 확인한다.",
+  "picked": {"no": 3, "product_id": 14488843, "product": "로이체 [단독] 2026 산리오 헬로키티 빗고데기", "sale_price": 37900, "reason": "헤어 도구 + 캐릭터 소품, 20~30대 여성 친구 선물 가격대, 위시 3만+", "curator_link": "https://gift-link.kakao.com/c/WsbhIsYu"},
+  "queue": [
+    {"product_id": 13873329, "product": "헤라 '수분 플럼핑' 누드 립밤 / 누드 글로스", "sale_price": 36000, "wish": "31.1만", "status": "큐레이터 링크 필요"},
+    {"product_id": 9245998, "product": "조말론런던 [선물포장] 핸드 크림 30ML", "sale_price": 34000, "wish": "13.4만", "status": "큐레이터 링크 필요"},
+    {"product_id": 9623909, "product": "입생로랑 캔디글로우 립밤", "sale_price": 49000, "wish": "19.1만", "status": "큐레이터 링크 필요"},
+    {"product_id": 2259144, "product": "디올 NEW 립 글로우 [각인]", "sale_price": 50000, "wish": "37.2만", "status": "큐레이터 링크 필요"}
+  ],
+  "skipped": [
+    {"product": "코니 코니빕 5종 기프트세트", "reason": "아기용품, 대상(20~30대 여성 본인용)과 안 맞음"},
+    {"product": "이름에 홀리데이·크리스마스가 들어간 세트들", "reason": "블로그를 오래 쓰려고 계절 상품은 뺌"}
+  ]
+}

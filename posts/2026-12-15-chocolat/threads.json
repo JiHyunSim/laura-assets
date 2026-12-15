@@ -2,7 +2,7 @@
   "platform": "threads",
   "account": "infinaxis.dev",
   "product": "르까도드마비 그랑쇼콜라 타르트 세트 16개입",
-  "body": "연말 선물 고르다가 리스트에 하나 더 넣었어요.\n르까도드마비 그랑쇼콜라 타르트 16개입.\n한 상자에 16개라 여럿이 나눠 먹기 좋은 구성이에요.\n초콜릿 좋아하는 분께 보내기 좋을 것 같아요.\n가격이랑 정보는 첫 댓글에 둘게요.",
+  "body": "제 선물 리스트에 하나 더 넣었어요.\n르까도드마비 그랑쇼콜라 타르트 16개입.\n한 상자에 16개라 여럿이 나눠 먹기 좋은 구성이에요.\n초콜릿 좋아하는 분께 보내기 좋을 것 같아요.\n가격이랑 정보는 첫 댓글에 둘게요.",
   "first_comment": "이 포스팅은 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n카카오톡 선물하기 · 르까도드마비 그랑쇼콜라 타르트 세트 16개입\nhttps://gift-link.kakao.com/c/7RhnRrPK\n\n12월 16일 확인 기준 판매가 38,000원이에요. 가격은 바뀔 수 있어요.",
   "curator_link": "https://gift-link.kakao.com/c/7RhnRrPK",
   "approved": false,
@@ -14,5 +14,10 @@
   "published": null,
   "error": null,
   "topic_tag": "선물추천",
-  "scheduled_for": "2026-12-20"
+  "scheduled_for": "2026-12-20",
+  "price_check": {
+    "checked_at": "2026-12-15T23:52:00Z",
+    "source": "gift.kakao.com/product/700486",
+    "sale_price": 38000
+  }
 }
