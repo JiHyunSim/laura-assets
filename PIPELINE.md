@@ -88,3 +88,8 @@ new → images_ready → dry_run_ok → published
 - 건너뜀: 우리 계정 댓글, 우리가 이미 답글을 단 댓글, 같은 게시물에서 이미 답글을 받은 사람의 다른 댓글, max_comment_age_days 지난 댓글.
 - 상한: 한 회차 per_run_cap, 최근 24시간 daily_cap. 같은 문구가 연달아 나오지 않게 고른다.
 - 저장소 기록에는 확인한 댓글 수·단 답글 수·오류 코드만. 댓글 내용과 작성자는 남기지 않는다.
+
+## 스레드 (준비 중, 기본 꺼짐)
+- 묶음 폴더의 threads.json: body(3~5줄, 링크 없음)와 first_comment(첫 줄은 대가성 문구, 그다음 큐레이터 링크).
+- 맥 poster.py 가 approved=true 인 threads.json 만 올린다. 순서: 본문 글 게시 → 우리 글에 답글로 first_comment 게시. 맥 설정 THREADS_MODE=off 가 기본.
+- 토큰은 맥 .env 에서만 읽는다. 저장소 기록에는 숫자와 오류 코드, 게시물 id 만.
