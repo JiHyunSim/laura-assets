@@ -53,10 +53,10 @@
   "approved": true,
   "approved_at": "2026-12-15T23:50:04Z",
   "approved_by": "cmsg_017ndbPupc2U9PwG8agMbamUARLk5YLjaW83AGzYJ3mfXd",
-  "status": "draft",
-  "blogger_post_id": null,
-  "url": null,
-  "published": null,
+  "status": "published",
+  "blogger_post_id": "4090329427743539985",
+  "url": "https://laura-gift-guide.blogspot.com/2026/12/blog-post.html",
+  "published": "2026-12-15T23:55:19Z",
   "error": null,
   "note": "대표님 요청(12-16 08:26): 인스타 프로필 링크를 블로그 주소로 바꾸고, 블로그에 상품 소개와 링크 글 추가. 새 상품은 hub_items에 번호를 이어 붙이고 --blogger-update 로 고침."
 }
