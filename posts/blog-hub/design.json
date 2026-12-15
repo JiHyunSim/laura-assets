@@ -1,0 +1,14 @@
+{
+  "no": "LINKS",
+  "palette": "cherry",
+  "handle": "@infinaxis.dev",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "선물 링크 모음",
+      "title": "번호로 찾는\n선물 링크\n모음",
+      "subtitle": "로라 선물 가이드 · 카카오톡 선물하기",
+      "art": "giftbox"
+    }
+  ]
+}
