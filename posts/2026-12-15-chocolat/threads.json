@@ -12,5 +12,7 @@
   "threads_post_id": null,
   "threads_reply_id": null,
   "published": null,
-  "error": null
+  "error": null,
+  "topic_tag": "선물추천",
+  "scheduled_for": "2026-12-20"
 }
