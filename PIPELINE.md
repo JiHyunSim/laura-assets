@@ -84,7 +84,7 @@ new → images_ready → dry_run_ok → published
 - 게시된 묶음(published 와 media_id, hub_no 가 있는 것)의 새 댓글에 우리 계정이 답글 하나를 단다. 링크는 넣지 않고 "프로필 링크 N번" 안내만.
 - 문구는 replies/config.json 의 variants 중 하나를 고르고 {no}·{product} 두 자리만 채운다. 그 밖의 저장소 글은 명령으로 읽지 않는다.
 - 조건: replies/config.json approved=true 이고 맥 설정 REPLY_MODE=on (또는 test: 시험 계정 댓글만). 기본 off, off 면 댓글을 읽지도 않는다.
-- reply_to_all_comments=false 면 keywords 중 하나가 들어간 댓글에만 단다.
+- reply_to_all_comments=true (2026-12-15 대표님 결정): 키워드와 상관없이 하트·이모지만 있는 댓글까지 모든 댓글에 단다. 다만 한 사람에게는 게시물당 답글 하나뿐이다. false 로 되돌리면 keywords 중 하나가 들어간 댓글에만 단다.
 - 건너뜀: 우리 계정 댓글, 우리가 이미 답글을 단 댓글, 같은 게시물에서 이미 답글을 받은 사람의 다른 댓글, max_comment_age_days 지난 댓글.
 - 상한: 한 회차 per_run_cap, 최근 24시간 daily_cap. 같은 문구가 연달아 나오지 않게 고른다.
 - 저장소 기록에는 확인한 댓글 수·단 답글 수·오류 코드만. 댓글 내용과 작성자는 남기지 않는다.
