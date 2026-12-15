@@ -19,9 +19,9 @@
     "max_benefit_price": 29700,
     "condition": "나에게 선물 시"
   },
-  "approved": false,
-  "approved_at": null,
-  "approved_by": null,
+  "approved": true,
+  "approved_at": "2026-12-15T22:15:05Z",
+  "approved_by": "심대표",
   "status": "draft",
   "blogger_post_id": null,
   "url": null,
