@@ -18,7 +18,7 @@
     "https://cdn.jsdelivr.net/gh/JiHyunSim/laura-assets@70e53629c9503afb7426aa860cb48e2ac2a1604b/posts/2026-12-15-chocolat/5.jpg"
   ],
   "caption": "이 포스팅은 제휴마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n초콜릿 좋아하는 친구에게 보낼 디저트를 찾는다면\n르까도드마비 그랑쇼콜라 타르트 세트 16개입을 정리했어요.\n\n- 호두·카카오닙스·라즈베리·무화과 4가지 맛, 16개입 (480g)\n- 판매가 38,000원 (12월 16일 선물하기 기준)\n- HACCP 인증, 배송비 무료\n- 제주·도서산간은 배송이 안 돼요\n- 가격은 바뀔 수 있어요\n\n카카오톡 선물하기로 바로 보낼 수 있어요.\n선물 링크는 프로필의 블로그 주소에서 2번을 찾아 주세요.\n\n#초콜릿타르트 #타르트선물 #디저트선물 #초콜릿선물 #생일선물추천 #친구선물 #20대선물 #30대선물 #집들이선물 #팀간식 #선물추천 #카카오톡선물하기",
-  "approved": true,
+  "approved": false,
   "approved_at": "2026-12-15T23:50:04Z",
   "approved_by": "cmsg_017ndbPupc2U9PwG8agMbamUARLk5YLjaW83AGzYJ3mfXd",
   "status": "images_ready",
@@ -32,5 +32,12 @@
   },
   "curator_link": "https://gift-link.kakao.com/c/7RhnRrPK",
   "hub_no": 2,
-  "note": "12-16 새 디자인 이미지로 바꿈, 계절 단어 뺌. 링크 모음 글이 올라간 뒤에만 게시."
+  "note": "12-16 새 디자인 이미지로 바꿈, 계절 단어 뺌. 링크 모음 글이 올라간 뒤에만 게시.",
+  "approval_cancelled": {
+    "at": "2026-12-17T23:51:00Z",
+    "by": "cmsg_01Ti3zvNyHC8p1PHcbdibJEhQyTa3MCssKhBTzRcwQoq1S",
+    "reason": "로라 전용 계정 전환 뒤 옛 상품 게시물 — 게시 도구 다시 켜기 전 승인 취소(대표님 승인)",
+    "was_approved_at": "2026-12-15T23:50:04Z",
+    "was_approved_by": "cmsg_017ndbPupc2U9PwG8agMbamUARLk5YLjaW83AGzYJ3mfXd"
+  }
 }
