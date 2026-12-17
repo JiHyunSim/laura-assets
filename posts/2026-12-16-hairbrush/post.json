@@ -13,9 +13,9 @@
   "approved": false,
   "approved_at": "2026-12-15T23:50:04Z",
   "approved_by": "cmsg_017ndbPupc2U9PwG8agMbamUARLk5YLjaW83AGzYJ3mfXd",
-  "status": "images_ready",
+  "status": "error",
   "published": null,
-  "error": null,
+  "error": "묶음의 account 가 이 맥 .env 의 계정과 다릅니다.",
   "price_check": {
     "checked_at": "2026-12-15T23:58:00Z",
     "source": "gift.kakao.com/product/14488843",
