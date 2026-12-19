@@ -10,9 +10,9 @@
   "approved": true,
   "approved_at": "2026-12-15T22:15:05Z",
   "approved_by": "심대표",
-  "status": "draft",
-  "threads_post_id": null,
+  "status": "published",
+  "threads_post_id": "18149675212591966",
   "threads_reply_id": null,
-  "published": null,
+  "published": "2026-12-19T04:23:09Z",
   "error": null
 }
